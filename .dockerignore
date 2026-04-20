@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+.DS_Store
+*.log
+.streamlit/secrets.toml
+alert_backfill.py
+alert_error.log
+alert.log
